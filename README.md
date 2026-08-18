@@ -48,6 +48,15 @@ Payload esperado:
 6. atualizar a linha/empresa na interface
 7. manter o modal aberto apenas em caso de falha
 
+### Como executar
+
+```bash
+npm install
+npm run dev
+```
+
+A aplicação usa Vite e fica disponível em `http://localhost:3000`.
+
 ### Observações
 
 Este documento registra a implementação do fluxo de modal por empresa e serve como referência para futuras integrações com backend ou para evolução da UX do módulo de Datamine.

@@ -22,7 +22,7 @@ interface HistoryEntry {
   companyId: string;
   companyName: string;
   category: CategoryOption;
-  month: string;
+  date: string;
   value: number;
   description: string;
 }
@@ -30,11 +30,6 @@ interface HistoryEntry {
 const DEFAULT_CATEGORIES: CategoryOption[] = [
   'Outras Entradas (Entradas Operacionais)',
   'Outras Saídas (Saídas Operacionais)',
-];
-
-const MONTH_OPTIONS = [
-  'JAN/2026', 'FEV/2026', 'MAR/2026', 'ABR/2026', 'MAI/2026', 'JUN/2026',
-  'JUL/2026', 'AGO/2026', 'SET/2026', 'OUT/2026', 'NOV/2026', 'DEZ/2026',
 ];
 
 export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
@@ -59,7 +54,8 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
 
   const [selectedCompanyId, setSelectedCompanyId] = useState(String(companyOptions[0]?.id ?? companyId));
   const [selectedCategory, setSelectedCategory] = useState<CategoryOption>(DEFAULT_CATEGORIES[0]);
-  const [selectedMonth, setSelectedMonth] = useState<string>(MONTH_OPTIONS[6]);
+  const todayIso = new Date().toISOString().slice(0,10);
+  const [selectedDate, setSelectedDate] = useState<string>(todayIso);
   const [valorAlimentado, setValorAlimentado] = useState<string>('');
   const [descricao, setDescricao] = useState('');
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -69,7 +65,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
       companyId: String(companyOptions[0]?.id ?? companyId),
       companyName: companyOptions[0]?.name ?? companyName,
       category: 'Outras Entradas (Entradas Operacionais)',
-      month: 'JUL/2026',
+      date: '2026-07-15',
       value: 12500,
       description: 'Ajuste inicial de operação',
     },
@@ -78,7 +74,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
       companyId: String(companyOptions[0]?.id ?? companyId),
       companyName: companyOptions[0]?.name ?? companyName,
       category: 'Outras Saídas (Saídas Operacionais)',
-      month: 'JUL/2026',
+      date: '2026-07-10',
       value: 3200,
       description: 'Pagamento de contingência',
     },
@@ -97,7 +93,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
       const firstCompany = companyOptions[0];
       setSelectedCompanyId(String(firstCompany?.id ?? companyId));
       setSelectedCategory(DEFAULT_CATEGORIES[0]);
-      setSelectedMonth(MONTH_OPTIONS[6]);
+        setSelectedDate(todayIso);
       setValorAlimentado('');
       setDescricao('');
       setEditingId(null);
@@ -109,7 +105,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
 
   const resetForm = () => {
     setSelectedCountryOrCategory();
-    setSelectedMonth(MONTH_OPTIONS[6]);
+    setSelectedDate(todayIso);
     setValorAlimentado('');
     setDescricao('');
     setEditingId(null);
@@ -131,7 +127,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
       companyId: String(selectedCompany.id),
       companyName: selectedCompany.name ?? 'Empresa',
       category: selectedCategory,
-      month: selectedMonth,
+      date: selectedDate,
       value: numericValue,
       description: descricao.trim() || 'Ajuste manual sem descrição',
     };
@@ -164,7 +160,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
   const handleEdit = (entry: HistoryEntry) => {
     setSelectedCompanyId(String(entry.companyId));
     setSelectedCategory(entry.category);
-    setSelectedMonth(entry.month);
+    setSelectedDate(entry.date);
     setValorAlimentado(String(entry.value));
     setDescricao(entry.description);
     setEditingId(entry.id);
@@ -235,16 +231,14 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
           </label>
 
           <label className="flex flex-col gap-2 text-sm font-medium text-slate-200">
-            Mês / Período
-            <select
-              value={selectedMonth}
-              onChange={(event) => setSelectedMonth(event.target.value)}
+            Data do Lançamento
+            <input
+              type="date"
+              value={selectedDate}
+              onChange={(e) => setSelectedDate(e.target.value)}
               className="rounded-lg border border-slate-700 bg-slate-800 px-3 py-2.5 text-sm text-white outline-none transition focus:border-cyan-500"
-            >
-              {MONTH_OPTIONS.map(month => (
-                <option key={month} value={month}>{month}</option>
-              ))}
-            </select>
+            />
+            <div className="text-xs text-slate-400 mt-1">Mês/Ano: <span className="font-semibold text-slate-200">{new Date(selectedDate).toLocaleString('pt-BR', { month: 'short', year: 'numeric' }).toUpperCase()}</span></div>
           </label>
 
           <label className="flex flex-col gap-2 text-sm font-medium text-slate-200">
@@ -295,7 +289,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
                 <tr>
                   <th className="px-3 py-2 font-medium">Empresa</th>
                   <th className="px-3 py-2 font-medium">Categoria</th>
-                  <th className="px-3 py-2 font-medium">Mês</th>
+                  <th className="px-3 py-2 font-medium">Data</th>
                   <th className="px-3 py-2 font-medium text-right">Valor</th>
                   <th className="px-3 py-2 font-medium text-right">Ações</th>
                 </tr>
@@ -312,7 +306,7 @@ export const CompanyBalanceModal: React.FC<CompanyBalanceModalProps> = ({
                     <tr key={entry.id} className="align-top">
                       <td className="px-3 py-3">{entry.companyName}</td>
                       <td className="px-3 py-3">{entry.category}</td>
-                      <td className="px-3 py-3">{entry.month}</td>
+                      <td className="px-3 py-3">{new Date(entry.date).toLocaleDateString('pt-BR')}</td>
                       <td className="px-3 py-3 text-right font-semibold text-cyan-300">
                         {new Intl.NumberFormat('pt-BR', {
                           style: 'currency',

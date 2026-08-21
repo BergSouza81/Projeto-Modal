@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "extractedAt": "2026-07-31T18:14:59.536Z",
+    "period": {
+      "start": "2026-01-01",
+      "end": "2027-01-01"
+    }
+  },
+  "balances": {
+    "items": []
+  },
+  "receivables": {
+    "items": []
+  },
+  "payables": {
+    "items": []
+  },
+  "movements": {
+    "items": []
+  }
+}

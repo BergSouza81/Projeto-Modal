@@ -1,0 +1,58 @@
+[
+  {
+    "month": "2026-01",
+    "gross": 2920116.05,
+    "net": 2639813.31,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Jan-2026"
+  },
+  {
+    "month": "2026-02",
+    "gross": 1865358.16,
+    "net": 1685278.16,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Fev-2026"
+  },
+  {
+    "month": "2026-03",
+    "gross": 1694195.69,
+    "net": 1483677.24,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Mar-2026"
+  },
+  {
+    "month": "2026-04",
+    "gross": 2467040.04,
+    "net": 2210060.34,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Abr-2026"
+  },
+  {
+    "month": "2026-05",
+    "gross": 2587100.86,
+    "net": 2360435.07,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Mai-2026"
+  },
+  {
+    "month": "2026-06",
+    "gross": 4145745.18,
+    "net": 3769806.28,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Jun-2026"
+  },
+  {
+    "month": "2026-07",
+    "gross": 1177833.68,
+    "net": 1050349.57,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Jul-2026"
+  },
+  {
+    "month": "2026-08",
+    "gross": 85614.15,
+    "net": 77161.15,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "Relatorio Faturamento Ago-2026"
+  }
+]

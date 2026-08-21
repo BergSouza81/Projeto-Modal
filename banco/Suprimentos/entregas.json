@@ -1,0 +1,14 @@
+{
+  "fetchedAt": "2026-08-14T03:38:02.992Z",
+  "total": 0,
+  "endpointUsed": null,
+  "fetchError": {
+    "resource": "entregasPedidos",
+    "path": "/purchase-order-deliveries | /purchase-orders-deliveries | /subsystems/suprimentos/pedidos-compra/entregas",
+    "status": 404,
+    "message": "Sienge request failed (404) for https://api.sienge.com.br/dinamicaempreendimentos/public/api/v1/subsystems/suprimentos/pedidos-compra/entregas?startDate=2026-01-01&endDate=2027-12-31&limit=200&offset=0",
+    "hint": "Verifique se o tenant expõe um endpoint de entregas de pedidos de compra e se o usuário possui permissão de Suprimentos."
+  },
+  "items": [],
+  "rawItems": []
+}

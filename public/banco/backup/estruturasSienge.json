@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "extractedAt": "2026-07-31T19:21:51.573Z"
+  },
+  "empresas": {
+    "items": [
+      {
+        "id": 1,
+        "name": "DINÂMICA EMPREENDIMENTOS",
+        "tradeName": "DINÂMICA"
+      },
+      {
+        "id": 2,
+        "name": "CONSTRUTORA ALPHA",
+        "tradeName": "ALPHA"
+      },
+      {
+        "id": 3,
+        "name": "INCORPORADORA BETA",
+        "tradeName": "BETA"
+      }
+    ]
+  },
+  "obras": {
+    "items": [
+      {
+        "id": 101,
+        "name": "Obra IFCE Camocim",
+        "companyId": 1,
+        "companyName": "DINÂMICA EMPREENDIMENTOS"
+      },
+      {
+        "id": 102,
+        "name": "Obra IFCE Acaraú",
+        "companyId": 1,
+        "companyName": "DINÂMICA EMPREENDIMENTOS"
+      },
+      {
+        "id": 103,
+        "name": "Residencial Horizonte",
+        "companyId": 2,
+        "companyName": "CONSTRUTORA ALPHA"
+      },
+      {
+        "id": 104,
+        "name": "Prédio Comercial Neo",
+        "companyId": 2,
+        "companyName": "CONSTRUTORA ALPHA"
+      },
+      {
+        "id": 105,
+        "name": "Condomínio Flores",
+        "companyId": 3,
+        "companyName": "INCORPORADORA BETA"
+      }
+    ]
+  }
+}

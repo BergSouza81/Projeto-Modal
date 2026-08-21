@@ -1,0 +1,44 @@
+[
+  {
+    "month": "2026-01",
+    "gross": 2920035.8,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  },
+  {
+    "month": "2026-02",
+    "gross": 1865358.16,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  },
+  {
+    "month": "2026-03",
+    "gross": 1694195.69,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  },
+  {
+    "month": "2026-04",
+    "gross": 2968015.14,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  },
+  {
+    "month": "2026-05",
+    "gross": 2587100.86,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  },
+  {
+    "month": "2026-06",
+    "gross": 3644700.08,
+    "net": null,
+    "source": "sienge-faturamento-print",
+    "sourceFile": "print-jan-jun-2026"
+  }
+]

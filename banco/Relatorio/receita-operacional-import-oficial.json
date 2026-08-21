@@ -1,0 +1,13 @@
+{
+  "importedAt": "2026-07-22T19:55:28.861Z",
+  "sourceFile": "banco\\Relatorio\\receita-operacional-oficial-por-mes.json",
+  "rawRows": 1,
+  "monthlyRows": 1,
+  "detailedRows": 0,
+  "monthlyOutputRows": 1,
+  "monthlyOutputFile": "banco/Relatorio/receita-operacional-oficial-por-mes.json",
+  "matched": 0,
+  "unmatched": 0,
+  "updatedNet": 0,
+  "updatedTaxes": 0
+}

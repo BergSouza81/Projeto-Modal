@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-08-14T03:47:34.410Z",
+  "config": {
+    "subdomain": "dinamicaempreendimentos",
+    "apiUser": "dinamicaempreendimentos-jrmorais",
+    "startDate": "2026-01-01",
+    "endDate": "2027-12-31"
+  },
+  "notes": [
+    "clientes, empresas e obras usam endpoints REST documentados do Sienge.",
+    "insumos é derivado dos itens de pedidos de compra (extração de nível de pedido).",
+    "comprasItens busca itens individuais de cada pedido do último mês via /purchase-orders/{id}/items.",
+    "entregas adiciona uma fonte opcional de data efetiva de entrega dos pedidos para enriquecer compras.json.",
+    "usuarios é derivado dos responsáveis e autores presentes nas obras e pedidos de compra.",
+    "financeiro agrega /checking-accounts, /accounts-balances (com date), /accounts-statements (com startDate/endDate), notas fiscais de compra e parcelas do contas a pagar.",
+    "rh tenta /employees, /job-positions e /departments do Sienge.",
+    "almoxarifado agrega saldos, movimentações e requisições salvas localmente quando disponíveis."
+  ],
+  "error": {
+    "message": "Sienge request failed (502) for https://api.sienge.com.br/dinamicaempreendimentos/public/api/v1/customers?onlyActive=true&limit=200&offset=0",
+    "status": 502,
+    "body": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n<title>\r\n</title>\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<style>\r\nbody {background-color:#c0c0c0;background-image:url(\"http://files.sienge.com.br/sienge_indisponivel.png\");background-repeat:no-repeat;background-position:center center;background-attachment:fixed;}\r\n<img src=\"sienge_indisponivel.png\" alt=\"erro\">\r\nh1{font-family:Arial, sans-serif;color:#000000;background-color:#ffffff;}\r\np {font-family:Georgia, serif;font-size:14px;font-style:normal;font-weight:normal;color:#000000;background-color:#ffffff;}\r\n</style>\r\n</head>\r\n<body>\r\n<h1></h1>\r\n<p></p>\r\n</body>\r\n</html>\r\n"
+  }
+}

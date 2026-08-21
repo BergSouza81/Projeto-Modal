@@ -1,0 +1,18 @@
+{
+  "lastSyncAt": "2026-08-05T13:43:36.311Z",
+  "previousSyncAt": "2026-08-04T19:18:42.859Z",
+  "incrementalWindow": {
+    "startDate": "2026-08-03",
+    "endDate": "2026-08-04"
+  },
+  "endpointUsed": "/subsystems/financeiro/contas-a-receber/parcelas [companyId]",
+  "queryUsed": {
+    "startDate": "2026-08-03",
+    "endDate": "2026-08-04",
+    "selectionType": "I",
+    "originsIds": "CR",
+    "mode": "company-scoped"
+  },
+  "syncError": null,
+  "total": 2892
+}

@@ -1,0 +1,86 @@
+RELATORIO SIENGE - DADOS ATUALIZADOS
+
+Periodo base: 01/07/2026 a 14/07/2026
+
+SAVINGS (ORCADO X COMPRADO)
+Pedidos no periodo: 60
+Comprado: R$ 1.028.486,72
+Orcado: nao disponivel no retorno da API para este tenant
+Economia (R$): nao calculavel
+Economia (%): nao calculavel
+
+SOLICITACOES DE COMPRAS (ABA SOLICITACOES)
+Janela 01/07/2026 a 07/07/2026
+Quantidade: 38
+Percentual: 82,61%
+Confirmacao de 38 solicitacoes: CONFIRMADO
+
+Janela 08/07/2026 a 14/07/2026
+Quantidade: 8
+Percentual: 17,39%
+Confirmacao de zero solicitacoes: NAO CONFIRMADO
+
+PEDIDOS DE COMPRAS (ABA CADASTROS DE PEDIDOS)
+Total no periodo 01/07/2026 a 14/07/2026: 60
+
+Janela 01/07/2026 a 07/07/2026
+Quantidade: 32
+Percentual: 53,33%
+
+Janela 08/07/2026 a 14/07/2026
+Quantidade: 28
+Percentual: 46,67%
+
+ATENDIMENTO (SOLICITACAO ATE AUTORIZACAO)
+Periodo: 01/07/2026 a 14/07/2026
+Solicitacoes com autorizacao: 54
+Tempo medio: 1,95 dias
+Menor tempo: 0,39 dias
+Maior tempo: 12,49 dias
+
+CAMINHOS E FONTES UTILIZADAS (PARA APRESENTACAO)
+
+Arquivo final do relatorio:
+C:\Users\saga\Documents\GitHub\DinamicaPotencia\public\banco\Relatorio_Sienge_Compras_2026-07-15.doc
+
+Base local sincronizada do Sienge (valores e consolidacoes):
+C:\Users\saga\Documents\GitHub\DinamicaPotencia\banco\compras.json
+C:\Users\saga\Documents\GitHub\DinamicaPotencia\public\banco\compras.json
+C:\Users\saga\Documents\GitHub\DinamicaPotencia\public\banco\backup\Compras\compras-cache.json
+
+Tela Sienge usada para conferir Solicitacoes de Compras:
+https://dinamicaempreendimentos.sienge.com.br/sienge/8/index.html#/common/page/736
+
+Tela Sienge usada para varredura de Pedidos de Compras:
+https://dinamicaempreendimentos.sienge.com.br/sienge/8/index.html#/suprimentos/compras/pedidos-de-compra/cadastros
+
+Rota/servico interno de consulta observado no Sienge (Solicitacoes):
+https://dinamicaempreendimentos.sienge.com.br/sienge/ADC/filterSolicitacao.do?consultar=true
+
+Script utilizado para sincronizacao da base local:
+C:\Users\saga\Documents\GitHub\DinamicaPotencia\scripts\sync-sienge.mjs
+
+
+------------------------------------------------------------------------------
+TEMPO DE SOLICITACAO X ENTREGA
+Periodo: 01/07/2026 a 14/07/2026
+Tempo medio estimado: 0,72 dias
+Pedidos com entrada em almoxarifado: 57/60
+Motivo: calculado pela primeira movimentacao de entrada de compra da mesma obra na base sincronizada
+Criterio: pedidos com data de solicitacao entre 01/07/2026 e 14/07/2026 e primeira entrada de material em almoxarifado da mesma obra
+Fonte local: banco/compras.json, banco/comprasItens.json, public/banco/almoxarifado.json
+Endereco Sienge: https://dinamicaempreendimentos.sienge.com.br/sienge/8/index.html#/suprimentos/compras/pedidos-de-compra/cadastros
+Rota observada na sincronizacao: /purchase-orders e /inventory-movements
+
+SOLICITACOES DENTRO DO PRAZO / SOLICITACOES TOTAIS
+Periodo: 01/07/2026 a 14/07/2026
+Quantidade: 33/60
+Percentual: 55,00%
+Criterio: pedidos com deliveryLate = false
+
+MATERIAL PARADO / ESTOQUE TOTAL
+Periodo: 01/07/2026 a 14/07/2026
+Material parado estimado: R$ 7.254.587,05
+Estoque total estimado: R$ 7.910.653,84
+Percentual: 91,71%
+Criterio: saldo estimado por movimentacoes ate 14/07/2026; material parado = saldo sem consumo no periodo

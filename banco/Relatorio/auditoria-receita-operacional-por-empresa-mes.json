@@ -1,0 +1,272 @@
+﻿[
+    {
+        "month":  "2026-01",
+        "company":  "AGORA INCORPORACOES",
+        "records":  2,
+        "gross":  36.11,
+        "net":  36.11,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-01",
+        "company":  "DINAMICA EMPREENDIMENTOS E SOLUCOES LTDA",
+        "records":  28,
+        "gross":  2920116.05,
+        "net":  2639813.31,
+        "diff":  280302.74,
+        "pctEqualRows":  3.6,
+        "pctNetMissing":  0
+    },
+    {
+        "month":  "2026-01",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  3,
+        "gross":  3805.37,
+        "net":  3805.37,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-01",
+        "company":  "SMN - STEEL MONTAGENS DO NORDESTE LTDA",
+        "records":  16,
+        "gross":  6100,
+        "net":  6100,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-01",
+        "company":  "THEOROS ASSESSORIA",
+        "records":  1,
+        "gross":  0.01,
+        "net":  0.01,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-02",
+        "company":  "AGORA INCORPORACOES",
+        "records":  1,
+        "gross":  34.57,
+        "net":  34.57,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-02",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  62,
+        "gross":  2749098.89,
+        "net":  2749098.89,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-02",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  7,
+        "gross":  33491.08,
+        "net":  33491.08,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-03",
+        "company":  "AGORA INCORPORACOES",
+        "records":  1,
+        "gross":  34.57,
+        "net":  34.57,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-03",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  72,
+        "gross":  2550967.68,
+        "net":  2550967.68,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-03",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  6,
+        "gross":  453225.79,
+        "net":  453225.79,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-03",
+        "company":  "JFK CONSTRUÃ‡Ã•ES",
+        "records":  5,
+        "gross":  15673.05,
+        "net":  15673.05,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-04",
+        "company":  "AGORA INCORPORACOES",
+        "records":  1,
+        "gross":  34.57,
+        "net":  34.57,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-04",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  90,
+        "gross":  1682768.42,
+        "net":  1682768.42,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-04",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  8,
+        "gross":  3244.29,
+        "net":  3244.29,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-04",
+        "company":  "JFK CONSTRUÃ‡Ã•ES",
+        "records":  1,
+        "gross":  24.12,
+        "net":  24.12,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-05",
+        "company":  "AGORA INCORPORACOES",
+        "records":  2,
+        "gross":  71.18,
+        "net":  71.18,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-05",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  94,
+        "gross":  2828874.58,
+        "net":  2828874.58,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-05",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  5,
+        "gross":  6497.85,
+        "net":  6497.85,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-05",
+        "company":  "JFK CONSTRUÃ‡Ã•ES",
+        "records":  3,
+        "gross":  117.92,
+        "net":  117.92,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-06",
+        "company":  "AGORA INCORPORACOES",
+        "records":  2,
+        "gross":  71.18,
+        "net":  71.18,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-06",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  61,
+        "gross":  2298156.69,
+        "net":  2298156.69,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-06",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  2,
+        "gross":  100000.05,
+        "net":  100000.05,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-06",
+        "company":  "JFK CONSTRUÃ‡Ã•ES",
+        "records":  3,
+        "gross":  62.59,
+        "net":  62.59,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-07",
+        "company":  "AGORA INCORPORACOES",
+        "records":  1,
+        "gross":  34.57,
+        "net":  34.57,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-07",
+        "company":  "DINAMICA EMPREENDIMENTOS",
+        "records":  41,
+        "gross":  5081592.63,
+        "net":  5081592.63,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    },
+    {
+        "month":  "2026-07",
+        "company":  "GENESIS EMPREENDIMENTOS SPE LTDA",
+        "records":  1,
+        "gross":  600,
+        "net":  600,
+        "diff":  0,
+        "pctEqualRows":  100,
+        "pctNetMissing":  100
+    }
+]

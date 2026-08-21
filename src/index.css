@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom transitions and scrollbars */
+@layer base {
+  body {
+    background-color: #060b16;
+    font-family: var(--font-sans);
+    color: #e2e8f0;
+    overflow-x: hidden;
+  }
+}
+
+/* Hide scrollbars for visual clarity where needed */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom styled thin scrollbars for dashboard widgets */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080f21;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}
+
+/* Animation helpers */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 8s linear infinite;
+}
+
+/* Smooth active indicator pulse */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 8px 2px rgba(249, 115, 22, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+@layer components {
+  .kpi-metric-row {
+    @apply flex items-center justify-between gap-3 flex-wrap min-w-0;
+  }
+
+  .kpi-metric-content {
+    @apply flex flex-col gap-1 min-w-0 flex-1;
+  }
+
+  .kpi-metric-value {
+    @apply block max-w-full whitespace-nowrap leading-tight;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi-metric-value-fluid {
+    font-size: clamp(0.95rem, 0.75vw + 0.55rem, 1.35rem);
+    letter-spacing: -0.01em;
+  }
+
+  .kpi-metric-title-row {
+    @apply flex items-start gap-2 min-w-0;
+  }
+
+  .kpi-metric-title-text {
+    @apply min-w-0 flex-1;
+  }
+
+  .kpi-metric-icon {
+    @apply shrink-0;
+  }
+}
+
+.purchase-print input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid #718096;
+  background: transparent;
+  color: #061737;
+  outline: none;
+  padding: 2px 3px;
+}
+
+.purchase-print table th, .purchase-print table td {
+  border: 1px solid #718096;
+  padding: 4px;
+}
+
+.purchase-print table th { min-width: 58px; }
+.purchase-print table th:nth-child(3) { min-width: 180px; }
+
+.purchase-items-table {
+  table-layout: fixed;
+}
+
+.purchase-items-table th:nth-child(1), .purchase-items-table td:nth-child(1) { width: 4%; }
+.purchase-items-table th:nth-child(2), .purchase-items-table td:nth-child(2) { width: 8%; }
+.purchase-items-table th:nth-child(3), .purchase-items-table td:nth-child(3) { width: 31%; }
+.purchase-items-table th:nth-child(4), .purchase-items-table td:nth-child(4) { width: 21%; }
+.purchase-items-table th:nth-child(5), .purchase-items-table td:nth-child(5) { width: 9ch; white-space: nowrap; }
+.purchase-items-table th:nth-child(6), .purchase-items-table td:nth-child(6) { width: 12ch; white-space: nowrap; }
+.purchase-items-table td:nth-child(5) input { display: block; width: 5ch; margin: 0 auto; }
+.purchase-items-table th:nth-child(7), .purchase-items-table td:nth-child(7) { width: 22%; }
+.purchase-items-table td:nth-child(6) input { display: block; width: 5ch; margin: 0 auto; }
+
+.purchase-print textarea {
+  display: block;
+  width: 100%;
+  min-height: 1.4em;
+  resize: none;
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+  color: #061737;
+  line-height: 1.35;
+  outline: none;
+  vertical-align: bottom;
+}
+
+.purchase-items-table td { vertical-align: bottom; }
+
+@media print {
+  body { background: white; overflow: visible; }
+  body > #root { display: none !important; }
+  .fixed { display: block !important; position: static !important; overflow: visible !important; padding: 0 !important; background: white !important; }
+  .no-print { display: none !important; }
+  .purchase-print { margin: 0 !important; padding: 8mm !important; width: 100% !important; }
+  .purchase-print input { border-bottom: 0 !important; }
+  .purchase-print textarea { overflow: visible !important; }
+  @page { size: landscape; margin: 5mm; }
+}
